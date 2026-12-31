@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T02:40:51.785780+00:00",
+  "updated": "2026-12-31T02:39:37.511269+00:00",
   "leads": [
+    {
+      "id": "84651fd28f07a1d95d0b",
+      "title": "【イベント出店レポート】ワンナビが8万人来場のジャパンわんこフェスタ2026 in お台場に初出店！協賛企業13社の景品が当たるガラポン抽選会を開催",
+      "url": "https://prtimes.jp/main/html/rd/p/000000006.000162237.html",
+      "published": "2026-12-31",
+      "source": "PR TIMES（公開RSS）",
+      "category": "懸賞",
+      "state": "未確認"
+    },
     {
       "id": "daa7a152963555f718d0",
       "title": "Pimax × Paper_Tracker 公式コラボ！高性能フェイストラッカーが抽選で1名様に当たるXプレゼントキャンペーンを開催（12/29～1/6）",
@@ -14,6 +23,15 @@
       "id": "3a567996950b03dbd7a8",
       "title": "松山市のアパマンショップ3店舗で新生活応援キャンペーン お部屋探しの来店で家具・家電が当たる抽選を実施",
       "url": "https://prtimes.jp/main/html/rd/p/000000727.000004256.html",
+      "published": "2026-12-30",
+      "source": "PR TIMES（公開RSS）",
+      "category": "懸賞",
+      "state": "未確認"
+    },
+    {
+      "id": "d596c7a0e1290456a241",
+      "title": "各抽選で3人に1人に1,000円分！最大2,000円分が当たる「あるるのお年玉キャンペーン」を開催",
+      "url": "https://prtimes.jp/main/html/rd/p/000000304.000144334.html",
       "published": "2026-12-30",
       "source": "PR TIMES（公開RSS）",
       "category": "懸賞",
